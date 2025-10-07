@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KampIntro", "KampIntro\KampIntro.csproj", "{58026C1C-0473-4475-92D3-5FF2D45A8188}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Donguler", "Donguler\Donguler.csproj", "{F89C3046-406E-4E94-8C11-2F947896CB28}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "classIntro", "classIntro\classIntro.csproj", "{0F500323-C21F-44E5-B1AA-FAC2A53D906F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Metotlar", "Metotlar\Metotlar.csproj", "{B614468C-6E8E-41E7-88CD-7C57259B5BBC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Matematik", "Matematik\Matematik.csproj", "{95649AED-69BF-4E48-93EB-887E8FD90363}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DegerVeReferansTipler", "DegerVeReferansTipler\DegerVeReferansTipler.csproj", "{77042EA0-E775-4495-A72F-D8683E0C8A52}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{58026C1C-0473-4475-92D3-5FF2D45A8188}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58026C1C-0473-4475-92D3-5FF2D45A8188}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58026C1C-0473-4475-92D3-5FF2D45A8188}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58026C1C-0473-4475-92D3-5FF2D45A8188}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F89C3046-406E-4E94-8C11-2F947896CB28}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F89C3046-406E-4E94-8C11-2F947896CB28}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F89C3046-406E-4E94-8C11-2F947896CB28}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F89C3046-406E-4E94-8C11-2F947896CB28}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0F500323-C21F-44E5-B1AA-FAC2A53D906F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0F500323-C21F-44E5-B1AA-FAC2A53D906F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0F500323-C21F-44E5-B1AA-FAC2A53D906F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0F500323-C21F-44E5-B1AA-FAC2A53D906F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B614468C-6E8E-41E7-88CD-7C57259B5BBC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B614468C-6E8E-41E7-88CD-7C57259B5BBC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B614468C-6E8E-41E7-88CD-7C57259B5BBC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B614468C-6E8E-41E7-88CD-7C57259B5BBC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{95649AED-69BF-4E48-93EB-887E8FD90363}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{95649AED-69BF-4E48-93EB-887E8FD90363}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{95649AED-69BF-4E48-93EB-887E8FD90363}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{95649AED-69BF-4E48-93EB-887E8FD90363}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77042EA0-E775-4495-A72F-D8683E0C8A52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77042EA0-E775-4495-A72F-D8683E0C8A52}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77042EA0-E775-4495-A72F-D8683E0C8A52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77042EA0-E775-4495-A72F-D8683E0C8A52}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A1995AAA-91CC-446B-9911-1D03AD78EF32}
+	EndGlobalSection
+EndGlobal
